@@ -7,6 +7,8 @@ on:
     paths:
       - 'json/**.json'
       - '!json/manifest.json'
+      - 'json2/**.json'
+      - '!json2/manifest.json'
   workflow_dispatch:
 
 permissions:
